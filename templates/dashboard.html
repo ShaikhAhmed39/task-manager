@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>My Assignments</h1>
+        <p id="progress-text">Progress: 50%</p>
+    </header>
+
+    <main>
+        <ul id="task-list">
+            <!-- Fake hardcoded tasks for now -->
+            <li class="task">
+                <span class="task-title">Math Homework</span>
+                <span class="task-deadline">Due: 2026-07-20</span>
+                <input type="checkbox" checked>
+            </li>
+            <li class="task">
+                <span class="task-title">History Essay</span>
+                <span class="task-deadline">Due: 2026-07-25</span>
+                <input type="checkbox">
+            </li>
+        </ul>
+
+        <form id="add-task-form">
+            <input type="text" id="title-input" placeholder="Assignment name" required>
+            <input type="date" id="deadline-input" required>
+            <button type="submit">Add Task</button>
+        </form>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
