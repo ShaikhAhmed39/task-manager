@@ -1,4 +1,6 @@
 # Task Manager
+**🔗 Live demo:** https://task-manager-j4eg.onrender.com
+> Note: hosted on Render's free tier — the first load after inactivity may take 30–60 seconds to wake up.
 
 A web app where students log in, add assignments with deadlines, mark them done, and track progress on a dashboard.
 
